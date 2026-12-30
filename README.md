@@ -17,7 +17,7 @@
 3. 按「訂閱」，Steam 會自動下載。
 4. 在 Wallpaper Engine 裡選「Rainy Cabin Window」套用，各項設定也在那裡調整。
 
-這個頁面只介紹功能。桌布的程式、美術和字型都是自製的，程式碼和美術原始檔沒有公開，有興趣的話可以[聯絡我](https://github.com/twtimlee/Rainy-Cabin-Window-Public/issues/new)。
+這個頁面只介紹功能。桌布的程式、美術和字型都是自製的，程式碼和美術原始檔沒有公開，有興趣的話可以寄信聯絡我：[timlee@muse.ai](mailto:timlee@muse.ai)。
 
 ## 雨
 
@@ -88,7 +88,7 @@
 
 ## 聯絡
 
-對這張桌布有興趣、想問怎麼做的，或是發現問題，可以[開一則 Issue](https://github.com/twtimlee/Rainy-Cabin-Window-Public/issues/new)（需要 GitHub 帳號）。Issue 的內容所有人都看得到，請不要寫個人資料。
+對這張桌布有興趣、想問怎麼做的，或是發現問題，可以寄信到 [timlee@muse.ai](mailto:timlee@muse.ai)。
 
 ---
 
@@ -109,7 +109,7 @@ The wallpaper is published on the [Steam Workshop](https://steamcommunity.com/sh
 3. Press Subscribe. Steam downloads it for you.
 4. Choose "Rainy Cabin Window" in Wallpaper Engine. You change its settings there too.
 
-This page only introduces the wallpaper. The code, art and font were all made for it. The source code and original art files are not public; if you are interested in them, you can [contact me](https://github.com/twtimlee/Rainy-Cabin-Window-Public/issues/new).
+This page only introduces the wallpaper. The code, art and font were all made for it. The source code and original art files are not public; if you are interested in them, email me at [timlee@muse.ai](mailto:timlee@muse.ai).
 
 ### Rain
 
@@ -180,4 +180,4 @@ What you enter, such as pay and dates, stays in your own Wallpaper Engine. The w
 
 ### Contact
 
-If you are interested in the wallpaper, want to know how something was made, or have found a problem, [open an Issue](https://github.com/twtimlee/Rainy-Cabin-Window-Public/issues/new). You need a GitHub account. Issues are visible to everyone, so please do not include personal information.
+If you are interested in the wallpaper, want to know how something was made, or have found a problem, email [timlee@muse.ai](mailto:timlee@muse.ai).
